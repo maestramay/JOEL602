@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/Styles.css">
+
+    <title>Proyecto de Vida Joel</title>
+</head>
+
+<body>
+
+<header class="header">
+    <h1>🚀 Proyecto de Vida</h1>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+        <a href="#">Mas</a>
+    </nav>
+</header>
+
+<section class="contenedor">
+    <h2>🌟 Productos y Servicios</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🤖 Inteligencia Artificial</h3>
+            <p>Tecnología innovadora para el futuro.</p>
+            <button onclick="mostrarImagen('Imagenes/ia.jpg')">Ver Imagen IA 🚀</button>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Salud de Calidad</h3>
+            <p>Bienestar y atención médica moderna.</p>
+            <button onclick="mostrarImagen('Imagenes/Salud')">Ver Imagen Salud 🚑</button>
+        </div>
+
+        <div class="card">
+            <h3>📚 Educación de Calidad</h3>
+            <p>Aprendizaje accesible y efectivo.</p>
+            <button onclick="mostrarImagen('imagenes/Educación')">Ver Imagen Educación 🎓</button>
+        </div>
+
+    </div>
+
+    <!-- Contenedor de la imagen grande -->
+    <div id="visorImagen" class="visor">
+        <span onclick="cerrarImagen()" class="cerrar">&times;</span>
+        <img id="imagenGrande" src="" alt="">
+    </div>
+</section>
+
+<section class="imagenes">
+    <img src="Imagenes/imagen_joel.jpg" alt="">
+    <img src="Imagenes/lamine.jpg" alt="">
+</section>
+<video width="3000" height="700" controls>
+        <source src="Imagenes\LamineYamal.mp4" type = "video/mp4">
+
+<section class="formulario">
+    <h2>📩 Contáctanos</h2>
+
+    <form>
+        <input type="text" placeholder="Tu nombre">
+        <input type="tel" placeholder="Tu teléfono">
+        <input type="email" placeholder="Tu correo">
+        <textarea placeholder="Escribe tu mensaje"></textarea>
+        <button type="submit">Enviar 🚀</button>
+    </form>
+</section>
+
+
+
+    
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+body {
+    font-family: 'Fredoka', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+/* HEADER */
+.header {
+    background: #ff6b6b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.header nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    text-align: center;
+    padding: 40px;
+}
+
+/* CARDS */
+.cards button {
+    background: linear-gradient(45deg, #3b82f6, #9333ea);
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.cards button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+.card:hover {
+    transform: scale(1.1) rotate(-2deg);
+}
+
+/* IMÁGENES */
+.imagenes {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+.imagenes img {
+    width: 400px;
+    border-radius: 40px;
+}
+
+/* FORMULARIO */
+.formulario {
+    text-align: center;
+    padding: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: linear-gradient(45deg, #ff6b6b, #feca57);
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+body {
+    font-size: 35px; /* aumenta todo el texto base */
+}
+/* Ventana de imagen grande */
+.visor {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.visor img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+}
+
+.visor .cerrar {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+.video-container {
+    position: center;
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0,255,255,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .video-container:hover {
+    transform: scale(10);
+    box-shadow: 0 0 50px rgba(0,255,255,0.9);
+  }
+
+  video {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+  }
+
+  /* efecto glow animado */
+  .video-container::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: linear-gradient(45deg, #00f7ff, #ff00ff, #00f7ff);
+    z-index: -1;
+    filter: blur(10px);
+    opacity: 0.7;
+    animation: glow 6s linear infinite;
+  }
+
+  @keyframes glow {
+    0% { filter: blur(10px) hue-rotate(0deg); }
+    100% { filter: blur(10px) hue-rotate(360deg); }
+  }
+
+  /* 📸 IMÁGENES */
+.imagenes img {
+    width: 300px;
+    margin: 10px;
+    border: 5px solid #00c6ff; /* marco */
+    border-radius: 15px; /* bordes redondeados */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4); /* sombra */
+    transition: 0.3s;
+}
+
+.imagenes img:hover {
+    transform: scale(1.05);
+    border-color: #0072ff;
+}
+
+/* 🎥 VIDEO */
+video {
+    width: 90%;
+    max-width: 800px;
+    display: block;
+    margin: 20px auto;
+    border: 6px solid #ff4b5c; /* marco del video */
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
